@@ -1,0 +1,29 @@
+# Documentation
+This project represents a social network where people can share their pictures and videos, as well as leaving comments and connecting with other users.
+Administrators have insight into all user activity.
+# Database design
+
+Database is made by using Code-first approach in Entity Framework.
+
+![dbNEWNEW](https://github.com/svetozarzvkvc/social-network-api/assets/111775674/6fa46578-9aa8-402d-b1eb-0416e9232380)
+
+# Functionalities
+
+System works with three different roles: unauthorized user, authorized user and administrator.
+
+* **Registration** Unauthorized users can register. During registration, user data is validated, and the user is notified of possible errors.
+
+* **Login** After successful registration users can then login. Email and password are needed during login, and after successful login users are given new JWT token for further access to certain functionalities.
+
+* **Creating category** Administrators can create categories, if all validation criteria are met category is inserted in database, if not user will be notified of the error.
+* **Updating category** Administrators can update category data and those data are also being validated on the server.
+* **Deleting category** Administrators can delete category from the system.
+* **Creating post** Users and administrators can create posts, picture and video files can be uploaded when creating such but one of those need to be uploaded on creating. Also, all validation rules need to be met to create a post.
+* **Updating post** Users and administrators can update posts, administrators can update any post while users can update only the posts that they have posted.
+* **Deleting post** Users and administrators can delete posts, administrators can delete any post while users can delete only the posts that they have posted.
+* **Sending friend request** Users can send friend requests to other users.
+* **Accepting friend request** Users can accept their friend requests.
+* **Rejecting friend request** Users can reject incoming friend requests.
+* **Creating comment** Users can leave a comment on a post. They can only comment on posts which were uploaded by their friends.
+* **Updating comment** Users can update their comment if they wish.
+* **Deleting comment** Users and administrators can delete comments, users can delete only comments they have made, and administrators can delete any comment.
