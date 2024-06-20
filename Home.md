@@ -5,7 +5,7 @@ Administrators have insight into all user activity.
 
 Database is made by using Code-first approach in Entity Framework.
 
-![dbNEWNEW](https://github.com/svetozarzvkvc/social-network-api/assets/111775674/6fa46578-9aa8-402d-b1eb-0416e9232380)
+![dbNEWNEW](https://github.com/svetozarzvkvc/social-network-api/assets/111775674/8b6399b2-a78a-4be2-8a08-f5ef8b12089a)
 
 # Functionalities
 
